@@ -1,0 +1,70 @@
+# ===== JetBrains / IntelliJ IDEA / PyCharm =====
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.idea_modules/
+atlassian-ide-plugin.xml
+cmake-build-*/
+.fleet/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ===== 虛擬環境 =====
+.venv/
+venv/
+env/
+ENV/
+
+# ===== 模型權重（太大，不進版控） =====
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+
+# ===== 執行輸出 / 紀錄 =====
+run_log.txt
+*.log
+*.srt
+
+# ===== 環境變數 / 機密 =====
+.env
+.env.*
+
+# ===== VS Code =====
+.vscode/
+
+# ===== 作業系統 =====
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ===== FFmpeg（各自安裝，不進版控） =====
+ffmpeg/
+ffmpeg-*/
+ffmpeg.exe
+ffprobe.exe
+ffplay.exe
+*.exe
+*.dll
